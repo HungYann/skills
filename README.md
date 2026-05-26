@@ -1,34 +1,61 @@
 # codex-skills
 
-Personal Codex skills collection.
+A curated Codex skills repository for personal productivity, project delivery, and workflow automation.
 
-This repository contains reusable skills for Codex, including system skills and custom skills (for example: `file-organizer`, `job-search`, `portfolio-designer`).
+This repo organizes reusable skills (system + custom) so they can be discovered and used directly by Codex.
 
-## Structure
+Repository: [HungYann/skills](https://github.com/HungYann/skills)
 
-- `.system/` Built-in/system skills
-- `file-organizer/` Scan-only local file inventory skill
-- `job-search/` Job search workflow skill
-- `portfolio-designer/` Portfolio visual design skill
-- `portfolio-pm/` Portfolio product planning skill
-- `quick-memo/` Quick memo skill
-- `vercel-deploy/` Vercel deployment skill
+## Repository Overview
 
-## Use in Codex
+- Purpose: Keep reusable Codex skills in one place, version-controlled and easy to share.
+- Audience: Codex users who want faster, repeatable workflows.
+- Design: One skill per folder, each with a required `SKILL.md`.
 
-Place this repo (or selected skill folders) under:
+## Skill Index
+
+- [`.system/`](./.system) Built-in system skills bundle
+- [`file-organizer/`](./file-organizer) Scan-only local file inventory skill
+- [`job-search/`](./job-search) Job search workflow skill
+- [`portfolio-designer/`](./portfolio-designer) Portfolio visual design skill
+- [`portfolio-pm/`](./portfolio-pm) Portfolio product planning skill
+- [`quick-memo/`](./quick-memo) Quick memo skill
+- [`vercel-deploy/`](./vercel-deploy) Vercel deployment skill
+
+## Resources and Links
+
+- Codex Skills Home (local): `~/.codex/skills`
+- Example custom skill: [`file-organizer/SKILL.md`](./file-organizer/SKILL.md)
+- System skill templates: [`./.system/skill-creator`](./.system/skill-creator)
+- Skill installer toolkit: [`./.system/skill-installer`](./.system/skill-installer)
+
+## Quick Start
+
+1. Clone this repository:
 
 ```bash
-~/.codex/skills
+git clone git@github.com:HungYann/skills.git
 ```
 
-Each skill folder should contain `SKILL.md` (and optional `scripts/`, `references/`, `assets/`).
+2. Place or symlink into Codex skill path:
 
-## Push to GitHub
+```bash
+mkdir -p ~/.codex
+ln -s ~/skills ~/.codex/skills
+```
+
+3. Ensure each skill contains:
+
+- `SKILL.md` (required)
+- `scripts/` (optional)
+- `references/` (optional)
+- `assets/` (optional)
+
+## Maintenance
 
 ```bash
 cd ~/.codex/skills
-git add README.md
-git commit -m "Add repository README"
-git push -u origin main
+git add .
+git commit -m "Update skills"
+git push
 ```
